@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Ace of Aces.vcxproj" />
+  <Project Path="Ace of Aces.vcxproj" Id="827045db-afda-4b7c-abb5-839a98a74010" />
 </Solution>
